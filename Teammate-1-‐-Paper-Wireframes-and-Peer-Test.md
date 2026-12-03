@@ -8,11 +8,11 @@
 5. Timetable (placeholder, "Coming soon")
 
 ### The paper sketches (photos)
-![Sketches 1 and 2: Home / find a place, and Place detail](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/fbb8cc745396db05919a9e2c72b4c67cfa55ac42/docs/sketches/sketch-1-home-and-2-detail.jpg)
+![Sketches 1 and 2: Home / find a place, and Place detail](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/feat/ui-detail/docs/sketches/sketch-1-home-and-2-detail.jpg)
 
-![Sketches 3 and 4: Place not found, and Mobile menu open](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/fbb8cc745396db05919a9e2c72b4c67cfa55ac42/docs/sketches/sketch-3-not-found-and-4-menu.jpg)
+![Sketches 3 and 4: Place not found, and Mobile menu open](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/feat/ui-detail/docs/sketches/sketch-3-not-found-and-4-menu.jpg)
 
-![Sketch 5: Timetable placeholder](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/fbb8cc745396db05919a9e2c72b4c67cfa55ac42/docs/sketches/sketch-5-timetable.jpg)
+![Sketch 5: Timetable placeholder](https://raw.githubusercontent.com/xavierc543/unileeds-mvp/feat/ui-detail/docs/sketches/sketch-5-timetable.jpg)
 
 The sketch of screen 3 is the version before the peer test (only a Back button). The updated version is in the Figma frame.
 
