@@ -20,6 +20,6 @@ A lightweight web app for University of Leeds students to check weekly classes a
 - Created the paper/Figma wireframes and colour/font choices on the Wiki.
 
 ### Ahmad
-- Created `timetable.csv` and `buildings.csv` plus dataset validation tests (`BuildingsDataTest.kt`).
+- Created `buildings.csv` plus dataset validation tests (`BuildingsDataTest.kt`).
 - Built custom 404/error pages and validation/edge-case tests (`StatusPages.kt`, `error.html`, `StatusPagesTest.kt`).
 - Managed the GitHub Kanban board and wrote user stories, acceptance criteria, and MoSCoW estimates.
